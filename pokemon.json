@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Gengar",
+    "type": "Ghost/Poison",
+    "region": "Kanto"
+  },
+  {
+    "name": "Venusaur",
+    "type": "Grass/Poison",
+    "region": "Kanto"
+  },
+  {
+    "name": "Fluttermane",
+    "type": "Ghost/Fairy",
+    "region": "Kanto"
+  }
+]
